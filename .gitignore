@@ -1,0 +1,12 @@
+# Vercel
+.vercel
+
+# OS / editor
+.DS_Store
+
+# Tooling artifacts
+.playwright-mcp/
+node_modules/
+
+# Local dev screenshots (not part of the app)
+*.png

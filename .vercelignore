@@ -1,0 +1,6 @@
+# Non-app files — keep the deploy clean
+*.md
+*.png
+*.pdf
+.playwright-mcp
+adhd_assessment_tool.html
