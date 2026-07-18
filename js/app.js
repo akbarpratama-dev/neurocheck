@@ -2,10 +2,13 @@
    Supabase auth, cloud saving, history tracking, profile and theme.
    The engine owns #app; this module owns #topnav, #view and #assessment-actions
    and decides which is visible. */
+import { inject } from "@vercel/analytics";
 import {
   getSession, onAuthChange, signUp, signIn, signOut,
   getProfile, upsertProfile, saveAssessment, listAssessments, deleteAssessment
 } from "./supabase-client.js";
+
+inject();
 
 const A = () => window.Assessment;
 
